@@ -1,0 +1,28 @@
+# hola_mundo.py
+print("🚀 INICIANDO SISTEMA DE GESTIÓN DE NEUMÁTICOS")
+print("=============================================")
+
+# Información del proyecto
+proyecto = "Sistema de Gestión para Fabricación de Neumáticos"
+universidad = "Tu Universidad"
+estudiante = "Tu Nombre"
+fecha_inicio = "Marzo 2024"
+
+print(f"Proyecto: {proyecto}")
+print(f"Universidad: {universidad}") 
+print(f"Estudiante: {estudiante}")
+print(f"Fecha inicio: {fecha_inicio}")
+
+# Primer cálculo relacionado a neumáticos
+caucho = 100
+negro_humo = 60
+azufre = 20
+
+total_material = caucho + negro_humo + azufre
+print(f"\n📊 CÁLCULO DE MEZCLA BASE:")
+print(f"Caucho: {caucho}kg")
+print(f"Negro de humo: {negro_humo}kg")
+print(f"Azufre: {azufre}kg")
+print(f"TOTAL: {total_material}kg")
+
+print("\n✅ Sistema configurado correctamente!")
